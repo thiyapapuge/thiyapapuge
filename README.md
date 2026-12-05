@@ -1,5 +1,8 @@
+<h1 align="center">Thiya Papuge</h1>
+
 <p align="center">
-  <img src="assets/banner.svg" alt="Thiya Papuge · Data Science & Machine Learning for Aerospace" width="100%">
+  <b>Data Science & Machine Learning for Aerospace</b><br>
+  Predictive maintenance · Earth observation · Robotics simulation
 </p>
 
 <p align="center">
