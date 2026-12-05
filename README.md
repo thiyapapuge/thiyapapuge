@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-PROFILE"><img src="https://img.shields.io/badge/LinkedIn-Thiya%20Papuge-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-Contact-24292f?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/thiya-papuge-78598537a/"><img src="https://img.shields.io/badge/LinkedIn-Thiya%20Papuge-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:thiya.papuge@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-24292f?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 I build data-driven projects that answer engineering and scientific questions, with a focus on aerospace and space applications. My work covers the full chain: auditing and preparing raw data, building and evaluating models, and turning the results into clear visualisations and interactive applications.
@@ -24,10 +24,12 @@ Where on Earth looks most like Jezero crater, the landing site of NASA's Perseve
 > - **Compare sites:** which site is best suited to which type of test
 > - **Jezero vs. new sites:** side-by-side comparison with the Martian reference
 
-<!-- Add a screenshot of the application as assets/mars-app.png -->
+<!-- Application screenshot: upload it as assets/mars-app.png, then delete this line and the "END" line below to show it
 <p align="center">
   <img src="assets/mars-app.png" alt="Planetary Analog Finder application" width="100%">
 </p>
+END -->
+
 
 <p align="center">
   <img src="assets/mars-sites-map.png" alt="4,553 candidate sites scanned worldwide" width="100%">
@@ -71,7 +73,7 @@ Predictive maintenance for aircraft engines: estimating how many flight cycles a
 | | Baseline (Ridge) | Best model (Gradient boosting) |
 |---|:---:|:---:|
 | Cross-validated RMSE | 23.1 cycles | **14.4 cycles (−38%)** |
-| Test RMSE, official NASA test set | 21.0 cycles | **13.1 cycles** |
+| Test RMSE, official NASA test set | 20.9 cycles | **13.1 cycles** |
 
 <details>
 <summary><b>Prediction analysis on the test set</b></summary>
