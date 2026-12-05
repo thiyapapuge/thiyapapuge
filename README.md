@@ -55,5 +55,5 @@ Areas of interest
 Aerospace · Space exploration · Predictive maintenance · Remote sensing · Autonomous systems
 
 Contact
-LinkedIn: linkedin.com/in/YOUR-PROFILE
-Email: your.email@example.com
+LinkedIn: https://www.linkedin.com/in/thiya-papuge-78598537a/
+Email: thiya.papuge@gmail.com
